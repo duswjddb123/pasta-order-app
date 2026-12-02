@@ -1,9 +1,9 @@
 {
-  "name": "forno-server",
+  "name": "gopasta-server",
   "version": "1.0.0",
   "private": true,
   "type": "module",
-  "description": "FORNO 파스타 주문 앱 API 서버",
+  "description": "GOPASTA 파스타 주문 앱 API 서버",
   "scripts": {
     "start": "node index.js",
     "dev": "node --watch index.js",

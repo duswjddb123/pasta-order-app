@@ -13,7 +13,7 @@ export default function MenuImage({ src, alt }) {
   if (!imageSrc || failed) {
     return (
       <div className="menu-image menu-image-fallback" role="img" aria-label={alt}>
-        <span>FORNO</span>
+        <span>GOPASTA</span>
       </div>
     )
   }

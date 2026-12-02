@@ -31,7 +31,7 @@ app.use((error, req, res, next) => {
 createSchema()
   .then(() => {
     app.listen(port, '0.0.0.0', () => {
-      console.log(`FORNO server listening on http://localhost:${port}`)
+      console.log(`GOPASTA server listening on http://localhost:${port}`)
     })
   })
   .catch(async (error) => {

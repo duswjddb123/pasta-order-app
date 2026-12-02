@@ -1,4 +1,4 @@
-const STORAGE_KEY = 'forno-pasta-store-v1'
+const STORAGE_KEY = 'gopasta-store-v1'
 
 const NEXT_STATUS = {
   '주문 접수': '제조 중',

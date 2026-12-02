@@ -2,7 +2,7 @@ export default function Header({ tab, onChange }) {
   return (
     <header className="header">
       <div className="header-inner">
-        <div className="brand">FORNO</div>
+        <div className="brand">GOPASTA</div>
         <nav className="nav" aria-label="주요 메뉴">
           <button
             type="button"
